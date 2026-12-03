@@ -35,7 +35,7 @@ public class KitsunePvPExtendedMod : IModApi
         }
         if (!patched)
         {
-            Log.Error("[KitsunePvP] FATAL: NetPackageDamageEntity.ProcessPackage not found — mod will not function.");
+            KLog.Error("[KitsunePvP] FATAL: NetPackageDamageEntity.ProcessPackage not found — mod will not function.");
         }
 
         // Trace patches (PvPTrace) are kept in source for future debugging but

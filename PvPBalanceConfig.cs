@@ -48,7 +48,7 @@ public sealed class PvPBalanceConfig
         }
         catch (Exception ex)
         {
-            Log.Error($"[KitsunePvP] Reload failed: {ex.Message}");
+            KLog.Error($"[KitsunePvP] Reload failed: {ex.Message}");
         }
     }
 
@@ -68,7 +68,7 @@ public sealed class PvPBalanceConfig
         }
         catch (Exception ex)
         {
-            Log.Error($"[KitsunePvP] preset apply failed: {ex.Message}");
+            KLog.Error($"[KitsunePvP] preset apply failed: {ex.Message}");
             return false;
         }
     }
